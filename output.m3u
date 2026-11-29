@@ -52,11 +52,6 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12:00 29/11 🔴 Yokohama F Marinos vs FC Tokyo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4224d46db87041d239_9d3f700f_20261129.png?v=9d3f700f" group-title="⚽ Bóng Đá (3 LIVE)",12:00 29/11 🔴 Yokohama F Marinos vs FC Tokyo | GV
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://giovang.store/
-https://pzhgifbkllliv.vcdn.cloud/1795920063_hd/1795920063_hd@720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="13:00 29/11 🔴 Kawasaki Frontale vs Gamba Osaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4324d46db87041d333_d59560e4_20261129.png?v=d59560e4" group-title="⚽ Bóng Đá (3 LIVE)",13:00 29/11 🔴 Kawasaki Frontale vs Gamba Osaka | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -67,12 +62,12 @@ https://pzhgifbkllliv.vcdn.cloud/1795879095_hd/1795879095_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1795879136_hd/1795879136_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:30 29/11 Incheon United FC vs Gangwon FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4324d46db87041d387_cf5d11cf_20261129.png?v=cf5d11cf" group-title="⚽ Bóng Đá (3 LIVE)",14:30 29/11 Incheon United FC vs Gangwon FC | GV
+#EXTINF:-1 tvg-id="" tvg-name="14:30 29/11 🔴 Incheon United FC vs Gangwon FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4324d46db87041d387_cf5d11cf_20261129.png?v=cf5d11cf" group-title="⚽ Bóng Đá (3 LIVE)",14:30 29/11 🔴 Incheon United FC vs Gangwon FC | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1795879047_hd/1795879047_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:30 29/11 Incheon United FC vs Gangwon FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4324d46db87041d387_cf5d11cf_20261129.png?v=cf5d11cf" group-title="⚽ Bóng Đá (3 LIVE)",14:30 29/11 Incheon United FC vs Gangwon FC | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="14:30 29/11 🔴 Incheon United FC vs Gangwon FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4324d46db87041d387_cf5d11cf_20261129.png?v=cf5d11cf" group-title="⚽ Bóng Đá (3 LIVE)",14:30 29/11 🔴 Incheon United FC vs Gangwon FC | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
@@ -777,16 +772,16 @@ https://pzhgifbkllliv.vcdn.cloud/1795843256_hd/1795843256_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1795843281_hd/1795843281_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="13:00 29/11 🔴 Hoàng Sao vs Kiên Pháp" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f3144b9451_8bbfe317_20261129.png?v=8bbfe317" group-title="🎱 Billiards (2 LIVE)",13:00 29/11 🔴 Hoàng Sao vs Kiên Pháp | Choang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://choangtv25.com/
-https://cdn.sports-cas889abxfileposo.site/live/live10738/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="13:00 29/11 🔴 ĐÃNG BN vs HOÀNG VT" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bbdcf50429_5974e498_20261129.png?v=5974e498" group-title="🎱 Billiards (2 LIVE)",13:00 29/11 🔴 ĐÃNG BN vs HOÀNG VT | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live10739/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="13:00 29/11 🔴 Hoàng Sao vs Kiên Pháp" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f3144b9451_8bbfe317_20261129.png?v=8bbfe317" group-title="🎱 Billiards (2 LIVE)",13:00 29/11 🔴 Hoàng Sao vs Kiên Pháp | Choang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://choangtv25.com/
+https://cdn.sports-cas889abxfileposo.site/live/live10738/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="14:00 29/11 🔴 Công An Nhân Dân vs Ninh Bình" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0f02ccf74cd041b68d9ce2dd6ab7851c_ed0ff6d3_20261129.png?v=ed0ff6d3" group-title="🏐 Bóng Chuyền (1 LIVE)",14:00 29/11 🔴 Công An Nhân Dân vs Ninh Bình | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
