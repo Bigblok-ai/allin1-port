@@ -52,16 +52,6 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:30 01/12 🔴 Greece U17 vs Ecuador U17" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064082_14c544b6_20261201.png?v=14c544b6" group-title="⚽ Bóng Đá (9 LIVE)",21:30 01/12 🔴 Greece U17 vs Ecuador U17 | GV
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://giovang.store/
-https://pzhgifbkllliv.vcdn.cloud/1796097954_hd/1796097954_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:30 01/12 🔴 Greece U17 vs Ecuador U17" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064082_14c544b6_20261201.png?v=14c544b6" group-title="⚽ Bóng Đá (9 LIVE)",21:30 01/12 🔴 Greece U17 vs Ecuador U17 | PhaoHoa
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615
 #EXTINF:-1 tvg-id="" tvg-name="22:00 01/12 🔴 Egypt U17 vs Colombia U17" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0a1b1a4734d9a2bf064083_97fad57c_20261201.png?v=97fad57c" group-title="⚽ Bóng Đá (9 LIVE)",22:00 01/12 🔴 Egypt U17 vs Colombia U17 | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -107,6 +97,11 @@ https://pzhgifbkllliv.vcdn.cloud/1796006431_hd/1796006431_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1796006466_hd/1796006466_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="21:30 🔴 Greece U17 vs Ecuador U17" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91857_0d449fbc_20261201.png?v=0d449fbc" group-title="⚽ Bóng Đá (9 LIVE)",21:30 🔴 Greece U17 vs Ecuador U17 | PhaoHoa
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615
 #EXTINF:-1 tvg-id="" tvg-name="22:30 🔴 France U17 vs Uganda U17" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91859_5d1cd09b_20261201.png?v=5d1cd09b" group-title="⚽ Bóng Đá (9 LIVE)",22:30 🔴 France U17 vs Uganda U17 | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -472,27 +467,22 @@ https://pzhgifbkllliv.vcdn.cloud/1796139625_hd/1796139625_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1795976223_hd/1795976223_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:53 01/12 🔴 JERICO BANARES vs MICHAEL FELICIANO" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7cbc6601ce_df89e81f_20261201.png?v=df89e81f" group-title="🎱 Billiards (3 LIVE)",19:53 01/12 🔴 JERICO BANARES vs MICHAEL FELICIANO | Choang
+#EXTINF:-1 tvg-id="" tvg-name="19:53 01/12 🔴 JERICO BANARES vs MICHAEL FELICIANO" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7cbc6601ce_df89e81f_20261201.png?v=df89e81f" group-title="🎱 Billiards (2 LIVE)",19:53 01/12 🔴 JERICO BANARES vs MICHAEL FELICIANO | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live10804/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:16 01/12 🔴 WANING SURIGAO vs VANNIE CARBON (9-10 up)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4aa3bfbca1_82a6a57c_20261201.png?v=82a6a57c" group-title="🎱 Billiards (3 LIVE)",20:16 01/12 🔴 WANING SURIGAO vs VANNIE CARBON (9-10 up) | Choang
+#EXTINF:-1 tvg-id="" tvg-name="20:16 01/12 🔴 WANING SURIGAO vs VANNIE CARBON (9-10 up)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4aa3bfbca1_82a6a57c_20261201.png?v=82a6a57c" group-title="🎱 Billiards (2 LIVE)",20:16 01/12 🔴 WANING SURIGAO vs VANNIE CARBON (9-10 up) | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live10805/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:04 01/12 🔴 Padjot 8-10 one hand vs Euly." tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2cb2665bf1_4a394f19_20261201.png?v=4a394f19" group-title="🎱 Billiards (3 LIVE)",22:04 01/12 🔴 Padjot 8-10 one hand vs Euly. | Choang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://choangtv25.com/
-https://cdn.sports-cas889abxfileposo.site/live/live10806/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:45 02/12 Bayern Munich vs Hertha Berlin" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-02b32d213f_99e2d211_20261201.png?v=99e2d211" group-title="🎱 Billiards (3 LIVE)",02:45 02/12 Bayern Munich vs Hertha Berlin | Choang
+#EXTINF:-1 tvg-id="" tvg-name="02:45 02/12 Bayern Munich vs Hertha Berlin" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-02b32d213f_99e2d211_20261201.png?v=99e2d211" group-title="🎱 Billiards (2 LIVE)",02:45 02/12 Bayern Munich vs Hertha Berlin | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live10796/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 02/12 Inter Milan vs Genoa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3075514c57_fc8edd35_20261201.png?v=fc8edd35" group-title="🎱 Billiards (3 LIVE)",03:00 02/12 Inter Milan vs Genoa | Choang
+#EXTINF:-1 tvg-id="" tvg-name="03:00 02/12 Inter Milan vs Genoa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3075514c57_fc8edd35_20261201.png?v=fc8edd35" group-title="🎱 Billiards (2 LIVE)",03:00 02/12 Inter Milan vs Genoa | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
