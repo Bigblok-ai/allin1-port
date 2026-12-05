@@ -632,6 +632,11 @@ https://pull.digitalcdn.net/live/08824db21853450ea1a0271311ba1920/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/870ed0a7982f4376a7ca77bd1ef1b657/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="09:00 06/12 Wellington Phoenix vs Adelaide United FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2e24d46db870c66f64_69a3c14c_20261205.png?v=69a3c14c" group-title="⚽ Bóng Đá (7 LIVE)",09:00 06/12 Wellington Phoenix vs Adelaide United FC | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1796398911_hd/1796398911_hd@720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="00:30 Getafe vs Valencia" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95530_044b23dd_20261205.png?v=044b23dd" group-title="⚽ Bóng Đá (7 LIVE)",00:30 Getafe vs Valencia | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
