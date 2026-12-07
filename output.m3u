@@ -52,11 +52,26 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 🔴 Sevilla vs Malaga" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95785_f14802b7_20261208.png?v=f14802b7" group-title="⚽ Bóng Đá (1 LIVE)",03:00 🔴 Sevilla vs Malaga | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="03:00 08/12 🔴 Sevilla vs Malaga" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0cbcbb24d46db870bc9ad4_3efd0c84_20261208.png?v=3efd0c84" group-title="⚽ Bóng Đá (1 LIVE)",03:00 08/12 🔴 Sevilla vs Malaga | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://tntlrahk96liv.vcdn.cloud/1796656924_hd/1796656924_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="03:00 08/12 🔴 Sevilla vs Malaga" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0cbcbb24d46db870bc9ad4_3efd0c84_20261208.png?v=3efd0c84" group-title="⚽ Bóng Đá (1 LIVE)",03:00 08/12 🔴 Sevilla vs Malaga | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+#EXTINF:-1 tvg-id="" tvg-name="02:45 08/12 Fiorentina vs Cagliari" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0cbcbb24d46db870bc9abe_8b005ec7_20261208.png?v=8b005ec7" group-title="⚽ Bóng Đá (1 LIVE)",02:45 08/12 Fiorentina vs Cagliari | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://tntlrahk96liv.vcdn.cloud/1796656894_hd/1796656894_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="03:15 08/12 Alverca vs Moreirense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0cbcbb24d46db870bc9ae2_cd49e93e_20261208.png?v=cd49e93e" group-title="⚽ Bóng Đá (1 LIVE)",03:15 08/12 Alverca vs Moreirense | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://tntlrahk96liv.vcdn.cloud/1796656954_hd/1796656954_hd@720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="15:30 08/12 PSM Makassar vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622862_2a9bfbb9_20261208.png?v=2a9bfbb9" group-title="⚽ Bóng Đá (1 LIVE)",15:30 08/12 PSM Makassar vs Persik Kediri | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
