@@ -192,6 +192,11 @@ https://pull.digitalcdn.net/live/9daf506067814c6ea659d68e053b7423/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/430afaf753b74b999e7b37b34c095a15/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="03:00 08/12 Sevilla vs Malaga" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj1z3m0v_1ccc7f00_20261207.png?v=1ccc7f00" group-title="⚽ Bóng Đá (1 LIVE)",03:00 08/12 Sevilla vs Malaga | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/eb79e85122574910bc127cb7a9581715/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="00:30 Venezia vs Sassuolo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95759_bfafdbdc_20261207.png?v=bfafdbdc" group-title="⚽ Bóng Đá (1 LIVE)",00:30 Venezia vs Sassuolo | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
