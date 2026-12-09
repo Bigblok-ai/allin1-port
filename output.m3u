@@ -407,6 +407,11 @@ https://live.khoga.space/live/livehub11.flv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
+#EXTINF:-1 tvg-id="" tvg-name="00:45 Marseille vs Celta Vigo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96485_e3f05b59_20261210.png?v=e3f05b59" group-title="⚽ Bóng Đá (6 LIVE)",00:45 Marseille vs Celta Vigo | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/b1813d518a004ac6bc1fadb6bec59a67/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="02:00 Rayo Vallecano vs Ath Bilbao" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/35395_3e6261e1_20261210.png?v=3e6261e1" group-title="⚽ Bóng Đá (6 LIVE)",02:00 Rayo Vallecano vs Ath Bilbao | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -502,11 +507,6 @@ https://tntlrahk96liv.vcdn.cloud/1796830535_hd/1796830535_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://tntlrahk96liv.vcdn.cloud/1796830569_hd/1796830569_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:10 09/12 🔴 Kokoy Digos vs Toper Davao 6.10" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e25731e5c1_96cf2107_20261210.png?v=96cf2107" group-title="🎱 Billiards (3 LIVE)",22:10 09/12 🔴 Kokoy Digos vs Toper Davao 6.10 | Choang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://choangtv25.com/
-https://cdn.sports-cas889abxfileposo.site/live/live11118/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="23:08 09/12 🔴 ALAWIT DAVAO vs JOSUA MACO" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-44fd08efbd_55d98b39_20261210.png?v=55d98b39" group-title="🎱 Billiards (3 LIVE)",23:08 09/12 🔴 ALAWIT DAVAO vs JOSUA MACO | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -517,7 +517,7 @@ https://cdn.sports-cas889abxfileposo.site/live/live11121/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11122/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="00:45 10/12 Real Betis vs Como 1907" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-be4f298afc_1cda7f6a_20261210.png?v=1cda7f6a" group-title="🎱 Billiards (3 LIVE)",00:45 10/12 Real Betis vs Como 1907 | Choang
+#EXTINF:-1 tvg-id="" tvg-name="00:45 10/12 🔴 Real Betis vs Como 1907" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-be4f298afc_1cda7f6a_20261210.png?v=1cda7f6a" group-title="🎱 Billiards (3 LIVE)",00:45 10/12 🔴 Real Betis vs Como 1907 | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
