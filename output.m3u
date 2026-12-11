@@ -427,6 +427,11 @@ https://pull.digitalcdn.net/live/0ea350602e714e64925c0dd977c43f35/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/efdab305b9d34620b75ccf3080cfac07/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="01:00 13/12 Maritimo vs Rio Ave" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543424d46db870017e41_22e3ab60_20261212.png?v=22e3ab60" group-title="⚽ Bóng Đá (1 LIVE)",01:00 13/12 Maritimo vs Rio Ave | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1796928224_hd/1796928224_hd@720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="00:00 Toulouse W vs PSG W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97685_ab72daef_20261212.png?v=ab72daef" group-title="⚽ Bóng Đá (1 LIVE)",00:00 Toulouse W vs PSG W | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
