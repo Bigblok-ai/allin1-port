@@ -307,6 +307,11 @@ https://pull.digitalcdn.net/live/0b480100b73147d6ba3c3df6678c9082/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/6e1a72c09673411493ac129350463f4d/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="19:00 12/12 Hertha Berlin vs Darmstadt 98" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6np95moj_34156215_20261211.png?v=34156215" group-title="⚽ Bóng Đá (2 LIVE)",19:00 12/12 Hertha Berlin vs Darmstadt 98 | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/b8331e4181db4b9b8de0db35f316c5ea/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="00:00 Corum vs Amedspor" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96782_e6f0d937_20261211.png?v=e6f0d937" group-title="⚽ Bóng Đá (2 LIVE)",00:00 Corum vs Amedspor | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
