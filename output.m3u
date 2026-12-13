@@ -602,6 +602,11 @@ https://pull.digitalcdn.net/live/61f535a235d24c2ea786702209b1017b/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/2d610e3f15094e78ad1bac70e26a1390/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="17:30 14/12 FK Van vs Alashkert" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgwljwr51_8355237e_20261213.png?v=8355237e" group-title="⚽ Bóng Đá (9 LIVE)",17:30 14/12 FK Van vs Alashkert | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/e0259205daef4bbfa942e7099c99d939/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Manchester Utd" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98657_7d25e9e9_20261213.png?v=7d25e9e9" group-title="⚽ Bóng Đá (9 LIVE)",02:00 Crystal Palace vs Manchester Utd | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
