@@ -302,6 +302,11 @@ https://pull.digitalcdn.net/live/c7719d6d77694e8a93881378bec388af/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/28370574bfd948f6a878f4a9cafc9f38/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="03:00 14/12 Real Madrid vs Osasuna" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkv121rz8_f5c70715_20261213.png?v=f5c70715" group-title="⚽ Bóng Đá",03:00 14/12 Real Madrid vs Osasuna | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/ceb44876b53747c49cb9b779f2c91c6f/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="00:00 Parma vs Fiorentina" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98621_c85e6593_20261213.png?v=c85e6593" group-title="⚽ Bóng Đá",00:00 Parma vs Fiorentina | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
