@@ -147,6 +147,11 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="21:50 15/12 Al Hazem vs Al Qadsiah" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgkdg1rep_d3c542d7_20261215.png?v=d3c542d7" group-title="⚽ Bóng Đá (3 LIVE)",21:50 15/12 Al Hazem vs Al Qadsiah | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/5041c464deac40ee845a9803a2117168/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="22:00 15/12 El Gounah vs Abo Qair Semads" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b15f73a65527268f99c96f4_c67f7094_20261215.png?v=c67f7094" group-title="⚽ Bóng Đá (3 LIVE)",22:00 15/12 El Gounah vs Abo Qair Semads | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -402,16 +407,6 @@ https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-j
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="21:50 Al Hazem vs Al Qadsiah" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98958_9b05d34a_20261215.png?v=9b05d34a" group-title="⚽ Bóng Đá (3 LIVE)",21:50 Al Hazem vs Al Qadsiah | PhaoHoa
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="21:50 Al Hazem vs Al Qadsiah" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98958_9b05d34a_20261215.png?v=9b05d34a" group-title="⚽ Bóng Đá (3 LIVE)",21:50 Al Hazem vs Al Qadsiah | Phalang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/5041c464deac40ee845a9803a2117168/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="23:00 Levski Sofia vs Ludogorets" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98970_4eaab486_20261215.png?v=4eaab486" group-title="⚽ Bóng Đá (3 LIVE)",23:00 Levski Sofia vs Ludogorets | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -422,87 +417,82 @@ https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-j
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/91e528b34f01433ba768ef2db7c164c2/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="17:00 15/12 🔴 Goyang Orions vs Tainan TSG GhostHawks" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21614473_15af1ce5_20261215.png?v=15af1ce5" group-title="🏀 Bóng Rổ (3 LIVE)",17:00 15/12 🔴 Goyang Orions vs Tainan TSG GhostHawks | GV
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://giovang.store/
-https://pzhgifbkllliv.vcdn.cloud/1797230102_hd/1797230102_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 15/12 🔴 Shenzhen Leopards vs Shandong Hi-Speed Kirin" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21573477_aa9b75d1_20261215.png?v=aa9b75d1" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 15/12 🔴 Shenzhen Leopards vs Shandong Hi-Speed Kirin | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 15/12 🔴 Shenzhen Leopards vs Shandong Hi-Speed Kirin" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/21573477_aa9b75d1_20261215.png?v=aa9b75d1" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 15/12 🔴 Shenzhen Leopards vs Shandong Hi-Speed Kirin | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230204_hd/1797230204_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 15/12 🔴 QingDao Eagles vs Xinjiang Flying Tigers" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20573476_5eab87c0_20261215.png?v=5eab87c0" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 15/12 🔴 QingDao Eagles vs Xinjiang Flying Tigers | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 15/12 🔴 QingDao Eagles vs Xinjiang Flying Tigers" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20573476_5eab87c0_20261215.png?v=5eab87c0" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 15/12 🔴 QingDao Eagles vs Xinjiang Flying Tigers | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230301_hd/1797230301_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="00:00 16/12 Maccabi Tel Aviv vs Zalgiris" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29603277_12a4d105_20261215.png?v=12a4d105" group-title="🏀 Bóng Rổ (3 LIVE)",00:00 16/12 Maccabi Tel Aviv vs Zalgiris | GV
+#EXTINF:-1 tvg-id="" tvg-name="00:00 16/12 Maccabi Tel Aviv vs Zalgiris" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29603277_12a4d105_20261215.png?v=12a4d105" group-title="🏀 Bóng Rổ (2 LIVE)",00:00 16/12 Maccabi Tel Aviv vs Zalgiris | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797213854_hd/1797213854_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:15 16/12 Fenerbahce Ulker vs Hapoel Tel-Aviv" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/28603276_8a98f5fa_20261215.png?v=8a98f5fa" group-title="🏀 Bóng Rổ (3 LIVE)",02:15 16/12 Fenerbahce Ulker vs Hapoel Tel-Aviv | GV
+#EXTINF:-1 tvg-id="" tvg-name="02:15 16/12 Fenerbahce Ulker vs Hapoel Tel-Aviv" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/28603276_8a98f5fa_20261215.png?v=8a98f5fa" group-title="🏀 Bóng Rổ (2 LIVE)",02:15 16/12 Fenerbahce Ulker vs Hapoel Tel-Aviv | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797213885_hd/1797213885_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="08:00 16/12 Cleveland Cavaliers vs San Antonio Spurs" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39148271_98ef17d8_20261215.png?v=98ef17d8" group-title="🏀 Bóng Rổ (3 LIVE)",08:00 16/12 Cleveland Cavaliers vs San Antonio Spurs | GV
+#EXTINF:-1 tvg-id="" tvg-name="08:00 16/12 Cleveland Cavaliers vs San Antonio Spurs" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39148271_98ef17d8_20261215.png?v=98ef17d8" group-title="🏀 Bóng Rổ (2 LIVE)",08:00 16/12 Cleveland Cavaliers vs San Antonio Spurs | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797181510_hd/1797181510_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:00 16/12 Portland Trail Blazers vs Denver Nuggets" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24209274_0e00567b_20261215.png?v=0e00567b" group-title="🏀 Bóng Rổ (3 LIVE)",11:00 16/12 Portland Trail Blazers vs Denver Nuggets | GV
+#EXTINF:-1 tvg-id="" tvg-name="11:00 16/12 Portland Trail Blazers vs Denver Nuggets" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24209274_0e00567b_20261215.png?v=0e00567b" group-title="🏀 Bóng Rổ (2 LIVE)",11:00 16/12 Portland Trail Blazers vs Denver Nuggets | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797181452_hd/1797181452_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="17:00 16/12 Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20760373_bae73a8e_20261215.png?v=bae73a8e" group-title="🏀 Bóng Rổ (3 LIVE)",17:00 16/12 Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters | GV
+#EXTINF:-1 tvg-id="" tvg-name="17:00 16/12 Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20760373_bae73a8e_20261215.png?v=bae73a8e" group-title="🏀 Bóng Rổ (2 LIVE)",17:00 16/12 Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230560_hd/1797230560_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="17:30 16/12 Perth Wildcats vs Melbourne United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/12032276_fff19145_20261215.png?v=fff19145" group-title="🏀 Bóng Rổ (3 LIVE)",17:30 16/12 Perth Wildcats vs Melbourne United | GV
+#EXTINF:-1 tvg-id="" tvg-name="17:30 16/12 Perth Wildcats vs Melbourne United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/12032276_fff19145_20261215.png?v=fff19145" group-title="🏀 Bóng Rổ (2 LIVE)",17:30 16/12 Perth Wildcats vs Melbourne United | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230591_hd/1797230591_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 NanJing Monkey Kings vs Jilin Northeast Tigers" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22573478_a9411d93_20261215.png?v=a9411d93" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 16/12 NanJing Monkey Kings vs Jilin Northeast Tigers | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 NanJing Monkey Kings vs Jilin Northeast Tigers" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22573478_a9411d93_20261215.png?v=a9411d93" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 16/12 NanJing Monkey Kings vs Jilin Northeast Tigers | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://tntlrahk96liv.vcdn.cloud/1797230627_hd/1797230627_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Shanghai Jiushi Sharks vs Ningbo Rockets" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34573470_e732f316_20261215.png?v=e732f316" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 16/12 Shanghai Jiushi Sharks vs Ningbo Rockets | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Shanghai Jiushi Sharks vs Ningbo Rockets" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/34573470_e732f316_20261215.png?v=e732f316" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 16/12 Shanghai Jiushi Sharks vs Ningbo Rockets | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230658_hd/1797230658_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Liaoning Flying Leopards vs Beijing Shougang Ducks" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36573472_369bcadb_20261215.png?v=369bcadb" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 16/12 Liaoning Flying Leopards vs Beijing Shougang Ducks | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Liaoning Flying Leopards vs Beijing Shougang Ducks" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36573472_369bcadb_20261215.png?v=369bcadb" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 16/12 Liaoning Flying Leopards vs Beijing Shougang Ducks | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230681_hd/1797230681_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Suzhou Dragons Kentier vs Zhejiang Lions" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35573471_bef86e23_20261215.png?v=bef86e23" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 16/12 Suzhou Dragons Kentier vs Zhejiang Lions | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Suzhou Dragons Kentier vs Zhejiang Lions" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/35573471_bef86e23_20261215.png?v=bef86e23" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 16/12 Suzhou Dragons Kentier vs Zhejiang Lions | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230712_hd/1797230712_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Guangzhou Loong Lions vs SiChuan Jingqiang Blue Whales" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37573473_095e5926_20261215.png?v=095e5926" group-title="🏀 Bóng Rổ (3 LIVE)",18:35 16/12 Guangzhou Loong Lions vs SiChuan Jingqiang Blue Whales | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:35 16/12 Guangzhou Loong Lions vs SiChuan Jingqiang Blue Whales" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37573473_095e5926_20261215.png?v=095e5926" group-title="🏀 Bóng Rổ (2 LIVE)",18:35 16/12 Guangzhou Loong Lions vs SiChuan Jingqiang Blue Whales | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797230882_hd/1797230882_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="00:00 17/12 Besiktas Cola Turka vs EA7-Emporio Armani Milano" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24703273_77eb5b00_20261215.png?v=77eb5b00" group-title="🏀 Bóng Rổ (3 LIVE)",00:00 17/12 Besiktas Cola Turka vs EA7-Emporio Armani Milano | GV
+#EXTINF:-1 tvg-id="" tvg-name="00:00 17/12 Besiktas Cola Turka vs EA7-Emporio Armani Milano" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24703273_77eb5b00_20261215.png?v=77eb5b00" group-title="🏀 Bóng Rổ (2 LIVE)",00:00 17/12 Besiktas Cola Turka vs EA7-Emporio Armani Milano | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797213915_hd/1797213915_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:15 17/12 Panathinaikos vs Crvena Zvezda Red Star" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25703274_11210d2e_20261215.png?v=11210d2e" group-title="🏀 Bóng Rổ (3 LIVE)",02:15 17/12 Panathinaikos vs Crvena Zvezda Red Star | GV
+#EXTINF:-1 tvg-id="" tvg-name="02:15 17/12 Panathinaikos vs Crvena Zvezda Red Star" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25703274_11210d2e_20261215.png?v=11210d2e" group-title="🏀 Bóng Rổ (2 LIVE)",02:15 17/12 Panathinaikos vs Crvena Zvezda Red Star | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797213944_hd/1797213944_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:00 18/12 Hapoel Tel-Aviv vs Zalgiris" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29703278_b464dbbf_20261215.png?v=b464dbbf" group-title="🏀 Bóng Rổ (3 LIVE)",01:00 18/12 Hapoel Tel-Aviv vs Zalgiris | GV
+#EXTINF:-1 tvg-id="" tvg-name="01:00 18/12 Hapoel Tel-Aviv vs Zalgiris" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/29703278_b464dbbf_20261215.png?v=b464dbbf" group-title="🏀 Bóng Rổ (2 LIVE)",01:00 18/12 Hapoel Tel-Aviv vs Zalgiris | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
