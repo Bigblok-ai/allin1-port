@@ -52,6 +52,21 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="15:30 16/12 Persija Jakarta vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1748b865527268f968c1d2_e931ee53_20261216.png?v=e931ee53" group-title="⚽ Bóng Đá",15:30 16/12 Persija Jakarta vs Madura United | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1797402739_hd/1797402739_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="15:30 16/12 Persija Jakarta vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1748b865527268f968c1d2_e931ee53_20261216.png?v=e931ee53" group-title="⚽ Bóng Đá",15:30 16/12 Persija Jakarta vs Madura United | PhaoHoa
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
+#EXTINF:-1 tvg-id="" tvg-name="15:30 16/12 Persija Jakarta vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1748b865527268f968c1d2_e931ee53_20261216.png?v=e931ee53" group-title="⚽ Bóng Đá",15:30 16/12 Persija Jakarta vs Madura United | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/27d9f0a07f6640a78cb559b09a2309d0/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="15:30 16/12 Persija vs Persepam Madura Utd" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622880_027740a0_20261216.png?v=027740a0" group-title="⚽ Bóng Đá",15:30 16/12 Persija vs Persepam Madura Utd | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -572,16 +587,6 @@ https://pull.digitalcdn.net/live/6775d3ab2de34ef9afe8183c7cef0e49/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="15:30 Persija Jakarta vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99084_e6149ec0_20261216.png?v=e6149ec0" group-title="⚽ Bóng Đá",15:30 Persija Jakarta vs Madura United | PhaoHoa
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="15:30 Persija Jakarta vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99084_e6149ec0_20261216.png?v=e6149ec0" group-title="⚽ Bóng Đá",15:30 Persija Jakarta vs Madura United | Phalang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/27d9f0a07f6640a78cb559b09a2309d0/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="15:30 PSM Makassar vs Garudayaksa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99278_5b5cea37_20261216.png?v=5b5cea37" group-title="⚽ Bóng Đá",15:30 PSM Makassar vs Garudayaksa | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -682,32 +687,32 @@ https://pzhgifbkllliv.vcdn.cloud/1797213944_hd/1797213944_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797213985_hd/1797213985_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="00:00 16/12 🔴 CHU VIỆT HOÀNG vs TRƯƠNG DUY TÙNG" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c7cce621f1_e059fd06_20261216.png?v=e059fd06" group-title="🎱 Billiards (5 LIVE)",00:00 16/12 🔴 CHU VIỆT HOÀNG vs TRƯƠNG DUY TÙNG | Choang
+#EXTINF:-1 tvg-id="" tvg-name="00:00 16/12 🔴 CHU VIỆT HOÀNG vs TRƯƠNG DUY TÙNG" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c7cce621f1_e059fd06_20261216.png?v=e059fd06" group-title="🎱 Billiards (6 LIVE)",00:00 16/12 🔴 CHU VIỆT HOÀNG vs TRƯƠNG DUY TÙNG | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11528/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:30 16/12 🔴 Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-398c7de65b_2eeb6dd3_20261216.png?v=2eeb6dd3" group-title="🎱 Billiards (5 LIVE)",11:30 16/12 🔴 Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI) | Choang
+#EXTINF:-1 tvg-id="" tvg-name="11:30 16/12 🔴 Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-398c7de65b_2eeb6dd3_20261216.png?v=2eeb6dd3" group-title="🎱 Billiards (6 LIVE)",11:30 16/12 🔴 Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI) | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11521/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:30 16/12 🔴 Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-63becd6ca6_c751242b_20261216.png?v=c751242b" group-title="🎱 Billiards (5 LIVE)",11:30 16/12 🔴 Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI) | Choang
+#EXTINF:-1 tvg-id="" tvg-name="11:30 16/12 🔴 Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-63becd6ca6_c751242b_20261216.png?v=c751242b" group-title="🎱 Billiards (6 LIVE)",11:30 16/12 🔴 Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI) | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11522/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12:20 16/12 🔴 PHÙNG VĂN QUÝ vs NGUYỄN ĐỨC ANH" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a8e474efbb_a396187a_20261216.png?v=a396187a" group-title="🎱 Billiards (5 LIVE)",12:20 16/12 🔴 PHÙNG VĂN QUÝ vs NGUYỄN ĐỨC ANH | Choang
+#EXTINF:-1 tvg-id="" tvg-name="12:20 16/12 🔴 PHÙNG VĂN QUÝ vs NGUYỄN ĐỨC ANH" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a8e474efbb_a396187a_20261216.png?v=a396187a" group-title="🎱 Billiards (6 LIVE)",12:20 16/12 🔴 PHÙNG VĂN QUÝ vs NGUYỄN ĐỨC ANH | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11526/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12:30 16/12 🔴 Trương Đức Anh (NINH BÌNH) vs Nguyễn Phi Hùng (NGHỆ AN)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f7c0cc9ab5_c9a9d1fb_20261216.png?v=c9a9d1fb" group-title="🎱 Billiards (5 LIVE)",12:30 16/12 🔴 Trương Đức Anh (NINH BÌNH) vs Nguyễn Phi Hùng (NGHỆ AN) | Choang
+#EXTINF:-1 tvg-id="" tvg-name="12:30 16/12 🔴 Trương Đức Anh (NINH BÌNH) vs Nguyễn Phi Hùng (NGHỆ AN)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f7c0cc9ab5_c9a9d1fb_20261216.png?v=c9a9d1fb" group-title="🎱 Billiards (6 LIVE)",12:30 16/12 🔴 Trương Đức Anh (NINH BÌNH) vs Nguyễn Phi Hùng (NGHỆ AN) | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11527/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="13:20 16/12 N. HOÀNG TUẤN vs N. HUY TÔN" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-295bba06a8_7f3916f7_20261216.png?v=7f3916f7" group-title="🎱 Billiards (5 LIVE)",13:20 16/12 N. HOÀNG TUẤN vs N. HUY TÔN | Choang
+#EXTINF:-1 tvg-id="" tvg-name="13:20 16/12 🔴 N. HOÀNG TUẤN vs N. HUY TÔN" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-295bba06a8_7f3916f7_20261216.png?v=7f3916f7" group-title="🎱 Billiards (6 LIVE)",13:20 16/12 🔴 N. HOÀNG TUẤN vs N. HUY TÔN | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
