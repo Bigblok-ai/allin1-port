@@ -527,6 +527,11 @@ https://pull.digitalcdn.net/live/160fa3f69a384ae1b73833755d8910b5/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="00:00 21/12 Genoa vs Udinese" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwlkj1ryo_ac96421b_20261220.png?v=ac96421b" group-title="⚽ Bóng Đá (5 LIVE)",00:00 21/12 Genoa vs Udinese | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/7a17b5a42e25486c8bc6404a87a8ea00/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="00:30 Getafe vs Levante" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101291_acf2b794_20261220.png?v=acf2b794" group-title="⚽ Bóng Đá (5 LIVE)",00:30 Getafe vs Levante | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
