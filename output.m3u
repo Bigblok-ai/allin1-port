@@ -52,16 +52,6 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:00 19/12 🔴 Gamba Osaka vs FC Machida Zelvia" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68ce_8eb4977a_20261219.png?v=8eb4977a" group-title="⚽ Bóng Đá (6 LIVE)",14:00 19/12 🔴 Gamba Osaka vs FC Machida Zelvia | GV
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://giovang.store/
-https://pzhgifbkllliv.vcdn.cloud/1797609828_hd/1797609828_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:00 19/12 🔴 Gamba Osaka vs FC Machida Zelvia" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68ce_8eb4977a_20261219.png?v=8eb4977a" group-title="⚽ Bóng Đá (6 LIVE)",14:00 19/12 🔴 Gamba Osaka vs FC Machida Zelvia | PhaoHoa
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 #EXTINF:-1 tvg-id="" tvg-name="14:00 19/12 🔴 Kawasaki Frontale vs Kashiwa Reysol" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3765527268f9ee68d6_17b9f4a0_20261219.png?v=17b9f4a0" group-title="⚽ Bóng Đá (6 LIVE)",14:00 19/12 🔴 Kawasaki Frontale vs Kashiwa Reysol | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -97,6 +87,11 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="14:00 🔴 Gamba Osaka vs Machida" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99759_5515cf18_20261219.png?v=5515cf18" group-title="⚽ Bóng Đá (6 LIVE)",14:00 🔴 Gamba Osaka vs Machida | PhaoHoa
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
 #EXTINF:-1 tvg-id="" tvg-name="16:00 19/12 🔴 Perth Glory FC W vs Western Sydney Wanderers W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632139_5d4afe6b_20261219.png?v=5d4afe6b" group-title="⚽ Bóng Đá (6 LIVE)",16:00 19/12 🔴 Perth Glory FC W vs Western Sydney Wanderers W | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -707,76 +702,86 @@ https://pzhgifbkllliv.vcdn.cloud/1797670398_hd/1797670398_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797670478_hd/1797670478_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:34 19/12 🔴 hồ sở phát vs dương quốc hoàng" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7390230ce4_8a3bb4f2_20261219.png?v=8a3bb4f2" group-title="🎱 Billiards (2 LIVE)",15:34 19/12 🔴 hồ sở phát vs dương quốc hoàng | Choang
+#EXTINF:-1 tvg-id="" tvg-name="15:34 19/12 🔴 hồ sở phát vs dương quốc hoàng" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7390230ce4_8a3bb4f2_20261219.png?v=8a3bb4f2" group-title="🎱 Billiards (3 LIVE)",15:34 19/12 🔴 hồ sở phát vs dương quốc hoàng | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11670/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:50 19/12 🔴 Xu Tianyao vs Wang Sinuo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ebcfaf94dc_c7d330c8_20261219.png?v=c7d330c8" group-title="🎱 Billiards (2 LIVE)",15:50 19/12 🔴 Xu Tianyao vs Wang Sinuo | Choang
+#EXTINF:-1 tvg-id="" tvg-name="15:50 19/12 🔴 Xu Tianyao vs Wang Sinuo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ebcfaf94dc_c7d330c8_20261219.png?v=c7d330c8" group-title="🎱 Billiards (3 LIVE)",15:50 19/12 🔴 Xu Tianyao vs Wang Sinuo | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11671/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:54 19/12 Hsieh Yu-Wen vs ZHANG Pan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6ddcb084a0_f2753c13_20261219.png?v=f2753c13" group-title="🎱 Billiards (2 LIVE)",15:54 19/12 Hsieh Yu-Wen vs ZHANG Pan | Choang
+#EXTINF:-1 tvg-id="" tvg-name="15:54 19/12 🔴 Hsieh Yu-Wen vs ZHANG Pan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6ddcb084a0_f2753c13_20261219.png?v=f2753c13" group-title="🎱 Billiards (3 LIVE)",15:54 19/12 🔴 Hsieh Yu-Wen vs ZHANG Pan | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11672/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:00 19/12 Trần Nhật Long vs Võ Trần Anh Tuấn" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5eead325c6_2925a180_20261219.png?v=2925a180" group-title="🎱 Billiards (2 LIVE)",19:00 19/12 Trần Nhật Long vs Võ Trần Anh Tuấn | Choang
+#EXTINF:-1 tvg-id="" tvg-name="19:00 19/12 Trần Nhật Long vs Võ Trần Anh Tuấn" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5eead325c6_2925a180_20261219.png?v=2925a180" group-title="🎱 Billiards (3 LIVE)",19:00 19/12 Trần Nhật Long vs Võ Trần Anh Tuấn | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11652/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 19/12 Kyaw Wai Yan vs Atchey Chanreach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-570093baad_f42e3087_20261219.png?v=f42e3087" group-title="🎱 Billiards (2 LIVE)",19:15 19/12 Kyaw Wai Yan vs Atchey Chanreach | Choang
+#EXTINF:-1 tvg-id="" tvg-name="19:15 19/12 Kyaw Wai Yan vs Atchey Chanreach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-570093baad_f42e3087_20261219.png?v=f42e3087" group-title="🎱 Billiards (3 LIVE)",19:15 19/12 Kyaw Wai Yan vs Atchey Chanreach | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11653/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:30 19/12 Phùng Mạnh Thắng vs Phan Ngọc Hiếu" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd7ad6ed0e_e14addab_20261219.png?v=e14addab" group-title="🎱 Billiards (2 LIVE)",19:30 19/12 Phùng Mạnh Thắng vs Phan Ngọc Hiếu | Choang
+#EXTINF:-1 tvg-id="" tvg-name="19:30 19/12 Phùng Mạnh Thắng vs Phan Ngọc Hiếu" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd7ad6ed0e_e14addab_20261219.png?v=e14addab" group-title="🎱 Billiards (3 LIVE)",19:30 19/12 Phùng Mạnh Thắng vs Phan Ngọc Hiếu | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11654/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:30 19/12 Brentford vs Newcastle" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ec82b69cb5_8e7cabf8_20261219.png?v=8e7cabf8" group-title="🎱 Billiards (2 LIVE)",19:30 19/12 Brentford vs Newcastle | Choang
+#EXTINF:-1 tvg-id="" tvg-name="19:30 19/12 Brentford vs Newcastle" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ec82b69cb5_8e7cabf8_20261219.png?v=8e7cabf8" group-title="🎱 Billiards (3 LIVE)",19:30 19/12 Brentford vs Newcastle | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11647/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:45 19/12 William Richard Louis Gurgui vs Sherzod Qayumov" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7ea329c7b8_f459b899_20261219.png?v=f459b899" group-title="🎱 Billiards (2 LIVE)",19:45 19/12 William Richard Louis Gurgui vs Sherzod Qayumov | Choang
+#EXTINF:-1 tvg-id="" tvg-name="19:45 19/12 William Richard Louis Gurgui vs Sherzod Qayumov" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7ea329c7b8_f459b899_20261219.png?v=f459b899" group-title="🎱 Billiards (3 LIVE)",19:45 19/12 William Richard Louis Gurgui vs Sherzod Qayumov | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11655/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 19/12 Trần Nguyên Lộc vs Lei Li" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ed93b10106_8b8c3791_20261219.png?v=8b8c3791" group-title="🎱 Billiards (2 LIVE)",20:00 19/12 Trần Nguyên Lộc vs Lei Li | Choang
+#EXTINF:-1 tvg-id="" tvg-name="20:00 19/12 Trần Nguyên Lộc vs Lei Li" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ed93b10106_8b8c3791_20261219.png?v=8b8c3791" group-title="🎱 Billiards (3 LIVE)",20:00 19/12 Trần Nguyên Lộc vs Lei Li | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11656/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:15 19/12 Lê Quang Linh vs Nguyễn Mạnh Hải" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c1c5f75125_f8c02b60_20261219.png?v=f8c02b60" group-title="🎱 Billiards (2 LIVE)",20:15 19/12 Lê Quang Linh vs Nguyễn Mạnh Hải | Choang
+#EXTINF:-1 tvg-id="" tvg-name="20:15 19/12 Lê Quang Linh vs Nguyễn Mạnh Hải" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c1c5f75125_f8c02b60_20261219.png?v=f8c02b60" group-title="🎱 Billiards (3 LIVE)",20:15 19/12 Lê Quang Linh vs Nguyễn Mạnh Hải | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11657/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:30 19/12 Phạm Hoàng Hạo vs Phin Sochanty" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dfaeeddb43_328db3c6_20261219.png?v=328db3c6" group-title="🎱 Billiards (2 LIVE)",20:30 19/12 Phạm Hoàng Hạo vs Phin Sochanty | Choang
+#EXTINF:-1 tvg-id="" tvg-name="20:30 19/12 Phạm Hoàng Hạo vs Phin Sochanty" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dfaeeddb43_328db3c6_20261219.png?v=328db3c6" group-title="🎱 Billiards (3 LIVE)",20:30 19/12 Phạm Hoàng Hạo vs Phin Sochanty | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11658/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:45 19/12 Nguyễn Ngọc Thức / Nguyễn Xuân Phương vs Houn Mada / Pheakdey Dalin" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-35ea9c816b_5b576135_20261219.png?v=5b576135" group-title="🎱 Billiards (2 LIVE)",20:45 19/12 Nguyễn Ngọc Thức / Nguyễn Xuân Phương vs Houn Mada / Pheakdey Dalin | Choang
+#EXTINF:-1 tvg-id="" tvg-name="20:45 19/12 Nguyễn Ngọc Thức / Nguyễn Xuân Phương vs Houn Mada / Pheakdey Dalin" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-35ea9c816b_5b576135_20261219.png?v=5b576135" group-title="🎱 Billiards (3 LIVE)",20:45 19/12 Nguyễn Ngọc Thức / Nguyễn Xuân Phương vs Houn Mada / Pheakdey Dalin | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11659/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 19/12 Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-62c35bc3d5_b05c7839_20261219.png?v=b05c7839" group-title="🎱 Billiards (2 LIVE)",21:00 19/12 Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui | Choang
+#EXTINF:-1 tvg-id="" tvg-name="21:00 19/12 Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-62c35bc3d5_b05c7839_20261219.png?v=b05c7839" group-title="🎱 Billiards (3 LIVE)",21:00 19/12 Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11660/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:15 19/12 Hồ Tuấn An vs Tuolie Bahetijiang" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-10a2e91690_37bd5e3c_20261219.png?v=37bd5e3c" group-title="🎱 Billiards (2 LIVE)",21:15 19/12 Hồ Tuấn An vs Tuolie Bahetijiang | Choang
+#EXTINF:-1 tvg-id="" tvg-name="21:15 19/12 Hồ Tuấn An vs Tuolie Bahetijiang" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-10a2e91690_37bd5e3c_20261219.png?v=37bd5e3c" group-title="🎱 Billiards (3 LIVE)",21:15 19/12 Hồ Tuấn An vs Tuolie Bahetijiang | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live11661/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="22:00 19/12 Leeds United vs Fulham" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-963f12b362_905150a1_20261219.png?v=905150a1" group-title="🎱 Billiards (3 LIVE)",22:00 19/12 Leeds United vs Fulham | Choang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://choangtv25.com/
+https://cdn.sports-cas889abxfileposo.site/live/live11648/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="22:00 19/12 Man City vs Hull City" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bfd29143a0_d59fc696_20261219.png?v=d59fc696" group-title="🎱 Billiards (3 LIVE)",22:00 19/12 Man City vs Hull City | Choang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://choangtv25.com/
+https://cdn.sports-cas889abxfileposo.site/live/live11649/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="13:35 19/12 🔴 NEC Red Rockets Nữ vs Astemo Rivale Ibaraki Nữ" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3qqsvauds21i_829cc781_20261219.png?v=829cc781" group-title="🏐 Bóng Chuyền (2 LIVE)",13:35 19/12 🔴 NEC Red Rockets Nữ vs Astemo Rivale Ibaraki Nữ | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
