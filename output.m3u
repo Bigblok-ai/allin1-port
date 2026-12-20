@@ -52,397 +52,407 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (4 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | GV
+#EXTINF:-1 tvg-id="" tvg-name="00:30 21/12 🔴 Getafe vs Levante" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39054_18fe999f_20261221.png?v=18fe999f" group-title="⚽ Bóng Đá (5 LIVE)",00:30 21/12 🔴 Getafe vs Levante | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1797750444_hd/1797750444_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="00:30 21/12 🔴 Getafe vs Levante" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39054_18fe999f_20261221.png?v=18fe999f" group-title="⚽ Bóng Đá (5 LIVE)",00:30 21/12 🔴 Getafe vs Levante | Phalang
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://phalang.live/
+https://pull.digitalcdn.net/live/aacb94488f0c44eca92b7a5b72630d1a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (5 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797750698_hd/1797750698_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (4 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (5 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (4 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (5 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (4 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (5 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (4 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="01:30 21/12 🔴 Schalke 04 vs Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390b8_b27c3f09_20261221.png?v=b27c3f09" group-title="⚽ Bóng Đá (5 LIVE)",01:30 21/12 🔴 Schalke 04 vs Monchengladbach | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/43ac6b40fbf641e4b3d5f25948e2c2e5/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (4 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | GV
+#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (5 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797762379_hd/1797762379_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (4 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (5 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (4 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (5 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (4 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (5 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (4 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="02:45 21/12 🔴 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f0_45bc7b4b_20261221.png?v=45bc7b4b" group-title="⚽ Bóng Đá (5 LIVE)",02:45 21/12 🔴 Atalanta vs Napoli | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/d8a968fbf04a493b9a74f133bd001b87/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (4 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | GV
+#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (5 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797762401_hd/1797762401_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (4 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (5 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (4 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (5 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (4 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb390f7_5b7cd288_20261221.png?v=5b7cd288" group-title="⚽ Bóng Đá (5 LIVE)",03:00 21/12 🔴 Deportivo La Coruna vs Real Madrid | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Dep. La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyov55ryk_7281d84c_20261221.png?v=7281d84c" group-title="⚽ Bóng Đá (4 LIVE)",03:00 21/12 🔴 Dep. La Coruna vs Real Madrid | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="03:00 21/12 🔴 Dep. La Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyov55ryk_7281d84c_20261221.png?v=7281d84c" group-title="⚽ Bóng Đá (5 LIVE)",03:00 21/12 🔴 Dep. La Coruna vs Real Madrid | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/861431745b404accb2376056ca1ebbb3/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (4 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | GV
+#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (5 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797790818_hd/1797790818_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (4 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (5 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (4 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (5 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (4 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="15:00 21/12 FC Macarthur vs Central Coast Mariners FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39145_9be98a42_20261221.png?v=9be98a42" group-title="⚽ Bóng Đá (5 LIVE)",15:00 21/12 FC Macarthur vs Central Coast Mariners FC | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Adhyaksa Farmel FC vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb3914f_79c28179_20261221.png?v=79c28179" group-title="⚽ Bóng Đá (4 LIVE)",15:30 21/12 Adhyaksa Farmel FC vs PSM Makassar | GV
+#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Adhyaksa Farmel FC vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb3914f_79c28179_20261221.png?v=79c28179" group-title="⚽ Bóng Đá (5 LIVE)",15:30 21/12 Adhyaksa Farmel FC vs PSM Makassar | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797790858_hd/1797790858_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622889_4ca1dc58_20261221.png?v=4ca1dc58" group-title="⚽ Bóng Đá (4 LIVE)",15:30 21/12 Isenmulang Kalteng vs PSM Makassar | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622889_4ca1dc58_20261221.png?v=4ca1dc58" group-title="⚽ Bóng Đá (5 LIVE)",15:30 21/12 Isenmulang Kalteng vs PSM Makassar | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622889_4ca1dc58_20261221.png?v=4ca1dc58" group-title="⚽ Bóng Đá (4 LIVE)",15:30 21/12 Isenmulang Kalteng vs PSM Makassar | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622889_4ca1dc58_20261221.png?v=4ca1dc58" group-title="⚽ Bóng Đá (5 LIVE)",15:30 21/12 Isenmulang Kalteng vs PSM Makassar | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622889_4ca1dc58_20261221.png?v=4ca1dc58" group-title="⚽ Bóng Đá (4 LIVE)",15:30 21/12 Isenmulang Kalteng vs PSM Makassar | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="15:30 21/12 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622889_4ca1dc58_20261221.png?v=4ca1dc58" group-title="⚽ Bóng Đá (5 LIVE)",15:30 21/12 Isenmulang Kalteng vs PSM Makassar | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:30 21/12 Chinland FC vs Shan United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw1ld6ryo_fd7513fd_20261221.png?v=fd7513fd" group-title="⚽ Bóng Đá (4 LIVE)",16:30 21/12 Chinland FC vs Shan United | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="16:30 21/12 Chinland FC vs Shan United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw1ld6ryo_fd7513fd_20261221.png?v=fd7513fd" group-title="⚽ Bóng Đá (5 LIVE)",16:30 21/12 Chinland FC vs Shan United | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/097fb3f31c9c46e7bd6b2bc0bd739394/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797790892_hd/1797790892_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 TDTT Bac Ninh vs Thanh Hóa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39174_3b467d81_20261221.png?v=3b467d81" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 TDTT Bac Ninh vs Thanh Hóa | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/10d8ed7157f14970a0a4c7e7e5f2db8e/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797790916_hd/1797790916_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39178_09f13c78_20261221.png?v=09f13c78" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 SHB Đà Nẵng vs Công An Hà Nội | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/98febdfcc3a14530a636edf6a7a7e47b/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | GV
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797790948_hd/1797790948_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (4 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="18:00 21/12 Hải Phòng vs TP Hồ Chí Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb39180_94a7b5c1_20261221.png?v=94a7b5c1" group-title="⚽ Bóng Đá (5 LIVE)",18:00 21/12 Hải Phòng vs TP Hồ Chí Minh | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/bdc90e45748a49d5b49a422418601b52/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (4 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | GV
+#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (5 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797678504_hd/1797678504_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (4 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (5 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (4 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (5 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (4 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (5 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (4 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="19:15 21/12 Hà Nội vs Thép Xanh Nam Định" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261221.png?v=368b4f0d" group-title="⚽ Bóng Đá (5 LIVE)",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/db8fe510460c47acb69c491ae22dd46c/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:45 21/12 Ibri vs Al Nahda" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8s9x13gm95hk_e8f03e8d_20261221.png?v=e8f03e8d" group-title="⚽ Bóng Đá (4 LIVE)",19:45 21/12 Ibri vs Al Nahda | GV 1
+#EXTINF:-1 tvg-id="" tvg-name="19:45 21/12 Ibri vs Al Nahda" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8s9x13gm95hk_e8f03e8d_20261221.png?v=e8f03e8d" group-title="⚽ Bóng Đá (5 LIVE)",19:45 21/12 Ibri vs Al Nahda | GV 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797791010_hd/1797791010_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:45 21/12 Ibri vs Al Nahda" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8s9x13gm95hk_e8f03e8d_20261221.png?v=e8f03e8d" group-title="⚽ Bóng Đá (4 LIVE)",19:45 21/12 Ibri vs Al Nahda | GV 2
+#EXTINF:-1 tvg-id="" tvg-name="19:45 21/12 Ibri vs Al Nahda" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/8s9x13gm95hk_e8f03e8d_20261221.png?v=e8f03e8d" group-title="⚽ Bóng Đá (5 LIVE)",19:45 21/12 Ibri vs Al Nahda | GV 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797678507_hd/1797678507_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 21/12 UMM Salal vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639156_ca3cbdb1_20261221.png?v=ca3cbdb1" group-title="⚽ Bóng Đá (4 LIVE)",20:00 21/12 UMM Salal vs Al Shamal | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="20:00 21/12 UMM Salal vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639156_ca3cbdb1_20261221.png?v=ca3cbdb1" group-title="⚽ Bóng Đá (5 LIVE)",20:00 21/12 UMM Salal vs Al Shamal | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 21/12 UMM Salal vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639156_ca3cbdb1_20261221.png?v=ca3cbdb1" group-title="⚽ Bóng Đá (4 LIVE)",20:00 21/12 UMM Salal vs Al Shamal | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="20:00 21/12 UMM Salal vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639156_ca3cbdb1_20261221.png?v=ca3cbdb1" group-title="⚽ Bóng Đá (5 LIVE)",20:00 21/12 UMM Salal vs Al Shamal | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 21/12 UMM Salal vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639156_ca3cbdb1_20261221.png?v=ca3cbdb1" group-title="⚽ Bóng Đá (4 LIVE)",20:00 21/12 UMM Salal vs Al Shamal | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="20:00 21/12 UMM Salal vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639156_ca3cbdb1_20261221.png?v=ca3cbdb1" group-title="⚽ Bóng Đá (5 LIVE)",20:00 21/12 UMM Salal vs Al Shamal | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (4 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | GV
+#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (5 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797791092_hd/1797791092_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (4 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (5 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (4 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (5 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (4 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (5 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (4 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="21:00 21/12 Mumbai City vs Inter Kashi" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb39238_ff2ef718_20261221.png?v=ff2ef718" group-title="⚽ Bóng Đá (5 LIVE)",21:00 21/12 Mumbai City vs Inter Kashi | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/fe29ae339bb64d829904b56fff5bd461/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (4 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | GV
+#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (5 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797678512_hd/1797678512_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (4 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (5 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (4 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (5 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (4 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (5 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (4 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="21:45 21/12 Al-Riyadh vs Al Hilal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ac6dd5124d46db870d13beb_61d8b30f_20261221.png?v=61d8b30f" group-title="⚽ Bóng Đá (5 LIVE)",21:45 21/12 Al-Riyadh vs Al Hilal | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/c99db64be3ef43dca805f0a542a7d610/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Lusail City vs Al-Gharafa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639154_e3ff7e96_20261221.png?v=e3ff7e96" group-title="⚽ Bóng Đá (4 LIVE)",22:30 21/12 Lusail City vs Al-Gharafa | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Lusail City vs Al-Gharafa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639154_e3ff7e96_20261221.png?v=e3ff7e96" group-title="⚽ Bóng Đá (5 LIVE)",22:30 21/12 Lusail City vs Al-Gharafa | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Lusail City vs Al-Gharafa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639154_e3ff7e96_20261221.png?v=e3ff7e96" group-title="⚽ Bóng Đá (4 LIVE)",22:30 21/12 Lusail City vs Al-Gharafa | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Lusail City vs Al-Gharafa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639154_e3ff7e96_20261221.png?v=e3ff7e96" group-title="⚽ Bóng Đá (5 LIVE)",22:30 21/12 Lusail City vs Al-Gharafa | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Lusail City vs Al-Gharafa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639154_e3ff7e96_20261221.png?v=e3ff7e96" group-title="⚽ Bóng Đá (4 LIVE)",22:30 21/12 Lusail City vs Al-Gharafa | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Lusail City vs Al-Gharafa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1639154_e3ff7e96_20261221.png?v=e3ff7e96" group-title="⚽ Bóng Đá (5 LIVE)",22:30 21/12 Lusail City vs Al-Gharafa | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Al Mesaimeer Club vs Al-Arabi SC (Qatar)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh9x087qwz_cb259644_20261221.png?v=cb259644" group-title="⚽ Bóng Đá (4 LIVE)",22:30 21/12 Al Mesaimeer Club vs Al-Arabi SC (Qatar) | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="22:30 21/12 Al Mesaimeer Club vs Al-Arabi SC (Qatar)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh9x087qwz_cb259644_20261221.png?v=cb259644" group-title="⚽ Bóng Đá (5 LIVE)",22:30 21/12 Al Mesaimeer Club vs Al-Arabi SC (Qatar) | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/4bd0bb30b194432d94a8eb75356e315c/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="00:00 Bac Ninh vs Thanh Hoa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101339_b8e59565_20261221.png?v=b8e59565" group-title="⚽ Bóng Đá (4 LIVE)",00:00 Bac Ninh vs Thanh Hoa | PhaoHoa 1
+#EXTINF:-1 tvg-id="" tvg-name="00:00 Bac Ninh vs Thanh Hoa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101339_b8e59565_20261221.png?v=b8e59565" group-title="⚽ Bóng Đá (5 LIVE)",00:00 Bac Ninh vs Thanh Hoa | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="00:00 Bac Ninh vs Thanh Hoa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101339_b8e59565_20261221.png?v=b8e59565" group-title="⚽ Bóng Đá (4 LIVE)",00:00 Bac Ninh vs Thanh Hoa | PhaoHoa 2
+#EXTINF:-1 tvg-id="" tvg-name="00:00 Bac Ninh vs Thanh Hoa" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101339_b8e59565_20261221.png?v=b8e59565" group-title="⚽ Bóng Đá (5 LIVE)",00:00 Bac Ninh vs Thanh Hoa | PhaoHoa 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://live.khoga.space/live/livehub11.flv
-#EXTINF:-1 tvg-id="" tvg-name="00:00 Hai Phong vs Ho Chi Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101341_382d8bde_20261221.png?v=382d8bde" group-title="⚽ Bóng Đá (4 LIVE)",00:00 Hai Phong vs Ho Chi Minh | PhaoHoa 1
+#EXTINF:-1 tvg-id="" tvg-name="00:00 Hai Phong vs Ho Chi Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101341_382d8bde_20261221.png?v=382d8bde" group-title="⚽ Bóng Đá (5 LIVE)",00:00 Hai Phong vs Ho Chi Minh | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="00:00 Hai Phong vs Ho Chi Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101341_382d8bde_20261221.png?v=382d8bde" group-title="⚽ Bóng Đá (4 LIVE)",00:00 Hai Phong vs Ho Chi Minh | PhaoHoa 2
+#EXTINF:-1 tvg-id="" tvg-name="00:00 Hai Phong vs Ho Chi Minh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101341_382d8bde_20261221.png?v=382d8bde" group-title="⚽ Bóng Đá (5 LIVE)",00:00 Hai Phong vs Ho Chi Minh | PhaoHoa 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://live.khoga.space/live/livehub13.flv
-#EXTINF:-1 tvg-id="" tvg-name="01:15 Hanoi FC vs Nam Dinh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101349_bcb97900_20261221.png?v=bcb97900" group-title="⚽ Bóng Đá (4 LIVE)",01:15 Hanoi FC vs Nam Dinh | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="01:15 Hanoi FC vs Nam Dinh" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101349_bcb97900_20261221.png?v=bcb97900" group-title="⚽ Bóng Đá (5 LIVE)",01:15 Hanoi FC vs Nam Dinh | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="06:00 Trabzonspor vs Kocaelispor" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101490_f1291a6c_20261221.png?v=f1291a6c" group-title="⚽ Bóng Đá (4 LIVE)",06:00 Trabzonspor vs Kocaelispor | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="06:00 Trabzonspor vs Kocaelispor" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101490_f1291a6c_20261221.png?v=f1291a6c" group-title="⚽ Bóng Đá (5 LIVE)",06:00 Trabzonspor vs Kocaelispor | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="06:30 Getafe vs Levante" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101291_acf2b794_20261221.png?v=acf2b794" group-title="⚽ Bóng Đá (4 LIVE)",06:30 Getafe vs Levante | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="06:30 Getafe vs Levante" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101291_acf2b794_20261221.png?v=acf2b794" group-title="⚽ Bóng Đá (5 LIVE)",06:30 Getafe vs Levante | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="07:30 Schalke vs B. Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101307_ad611930_20261221.png?v=ad611930" group-title="⚽ Bóng Đá (4 LIVE)",07:30 Schalke vs B. Monchengladbach | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="07:30 Schalke vs B. Monchengladbach" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101307_ad611930_20261221.png?v=ad611930" group-title="⚽ Bóng Đá (5 LIVE)",07:30 Schalke vs B. Monchengladbach | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="08:45 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101315_b48b6731_20261221.png?v=b48b6731" group-title="⚽ Bóng Đá (4 LIVE)",08:45 Atalanta vs Napoli | PhaoHoa 1
+#EXTINF:-1 tvg-id="" tvg-name="08:45 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101315_b48b6731_20261221.png?v=b48b6731" group-title="⚽ Bóng Đá (5 LIVE)",08:45 Atalanta vs Napoli | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="08:45 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101315_b48b6731_20261221.png?v=b48b6731" group-title="⚽ Bóng Đá (4 LIVE)",08:45 Atalanta vs Napoli | PhaoHoa 2
+#EXTINF:-1 tvg-id="" tvg-name="08:45 Atalanta vs Napoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101315_b48b6731_20261221.png?v=b48b6731" group-title="⚽ Bóng Đá (5 LIVE)",08:45 Atalanta vs Napoli | PhaoHoa 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://live.khoga.space/live/livehub11.flv
-#EXTINF:-1 tvg-id="" tvg-name="09:00 Dep. A Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101316_18fff323_20261221.png?v=18fff323" group-title="⚽ Bóng Đá (4 LIVE)",09:00 Dep. A Coruna vs Real Madrid | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="09:00 Dep. A Coruna vs Real Madrid" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101316_18fff323_20261221.png?v=18fff323" group-title="⚽ Bóng Đá (5 LIVE)",09:00 Dep. A Coruna vs Real Madrid | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="09:45 Famalicao vs FC Porto" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101515_c10c94fa_20261221.png?v=c10c94fa" group-title="⚽ Bóng Đá (4 LIVE)",09:45 Famalicao vs FC Porto | PhaoHoa 1
+#EXTINF:-1 tvg-id="" tvg-name="09:45 Famalicao vs FC Porto" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101515_c10c94fa_20261221.png?v=c10c94fa" group-title="⚽ Bóng Đá (5 LIVE)",09:45 Famalicao vs FC Porto | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="09:45 Famalicao vs FC Porto" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101515_c10c94fa_20261221.png?v=c10c94fa" group-title="⚽ Bóng Đá (4 LIVE)",09:45 Famalicao vs FC Porto | PhaoHoa 2
+#EXTINF:-1 tvg-id="" tvg-name="09:45 Famalicao vs FC Porto" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101515_c10c94fa_20261221.png?v=c10c94fa" group-title="⚽ Bóng Đá (5 LIVE)",09:45 Famalicao vs FC Porto | PhaoHoa 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://live.khoga.space/live/livehub11.flv
-#EXTINF:-1 tvg-id="" tvg-name="21:00 Macarthur FC vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101327_60a068c2_20261221.png?v=60a068c2" group-title="⚽ Bóng Đá (4 LIVE)",21:00 Macarthur FC vs Central Coast Mariners | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="21:00 Macarthur FC vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101327_60a068c2_20261221.png?v=60a068c2" group-title="⚽ Bóng Đá (5 LIVE)",21:00 Macarthur FC vs Central Coast Mariners | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="21:30 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101328_f5afc5e5_20261221.png?v=f5afc5e5" group-title="⚽ Bóng Đá (4 LIVE)",21:30 Isenmulang Kalteng vs PSM Makassar | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="21:30 Isenmulang Kalteng vs PSM Makassar" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101328_f5afc5e5_20261221.png?v=f5afc5e5" group-title="⚽ Bóng Đá (5 LIVE)",21:30 Isenmulang Kalteng vs PSM Makassar | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="23:30 Imisli FK vs Sabah Baku" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101338_3edd0115_20261221.png?v=3edd0115" group-title="⚽ Bóng Đá (4 LIVE)",23:30 Imisli FK vs Sabah Baku | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="23:30 Imisli FK vs Sabah Baku" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101338_3edd0115_20261221.png?v=3edd0115" group-title="⚽ Bóng Đá (5 LIVE)",23:30 Imisli FK vs Sabah Baku | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
