@@ -52,402 +52,397 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:00 🔴 Newcastle vs Manchester City" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102514_6bac58cf_20261227.png?v=6bac58cf" group-title="⚽ Bóng Đá (1 LIVE)",03:00 🔴 Newcastle vs Manchester City | PhaoHoa
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-id="" tvg-name="11:15 27/12 Melbourne City W vs Sydney FC W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632142_9291d33a_20261227.png?v=9291d33a" group-title="⚽ Bóng Đá (1 LIVE)",11:15 27/12 Melbourne City W vs Sydney FC W | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="11:15 27/12 Melbourne City W vs Sydney FC W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632142_9291d33a_20261227.png?v=9291d33a" group-title="⚽ Bóng Đá",11:15 27/12 Melbourne City W vs Sydney FC W | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:15 27/12 Melbourne City W vs Sydney FC W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632142_9291d33a_20261227.png?v=9291d33a" group-title="⚽ Bóng Đá (1 LIVE)",11:15 27/12 Melbourne City W vs Sydney FC W | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="11:15 27/12 Melbourne City W vs Sydney FC W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632142_9291d33a_20261227.png?v=9291d33a" group-title="⚽ Bóng Đá",11:15 27/12 Melbourne City W vs Sydney FC W | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:15 27/12 Melbourne City W vs Sydney FC W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632142_9291d33a_20261227.png?v=9291d33a" group-title="⚽ Bóng Đá (1 LIVE)",11:15 27/12 Melbourne City W vs Sydney FC W | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="11:15 27/12 Melbourne City W vs Sydney FC W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632142_9291d33a_20261227.png?v=9291d33a" group-title="⚽ Bóng Đá",11:15 27/12 Melbourne City W vs Sydney FC W | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12:50 27/12 Adelaide United W vs Central Coast Mariners W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632143_32ed0ee9_20261227.png?v=32ed0ee9" group-title="⚽ Bóng Đá (1 LIVE)",12:50 27/12 Adelaide United W vs Central Coast Mariners W | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="12:50 27/12 Adelaide United W vs Central Coast Mariners W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632143_32ed0ee9_20261227.png?v=32ed0ee9" group-title="⚽ Bóng Đá",12:50 27/12 Adelaide United W vs Central Coast Mariners W | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12:50 27/12 Adelaide United W vs Central Coast Mariners W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632143_32ed0ee9_20261227.png?v=32ed0ee9" group-title="⚽ Bóng Đá (1 LIVE)",12:50 27/12 Adelaide United W vs Central Coast Mariners W | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="12:50 27/12 Adelaide United W vs Central Coast Mariners W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632143_32ed0ee9_20261227.png?v=32ed0ee9" group-title="⚽ Bóng Đá",12:50 27/12 Adelaide United W vs Central Coast Mariners W | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12:50 27/12 Adelaide United W vs Central Coast Mariners W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632143_32ed0ee9_20261227.png?v=32ed0ee9" group-title="⚽ Bóng Đá (1 LIVE)",12:50 27/12 Adelaide United W vs Central Coast Mariners W | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="12:50 27/12 Adelaide United W vs Central Coast Mariners W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632143_32ed0ee9_20261227.png?v=32ed0ee9" group-title="⚽ Bóng Đá",12:50 27/12 Adelaide United W vs Central Coast Mariners W | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá (1 LIVE)",14:00 27/12 Melbourne City vs Auckland FC | GV
+#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá",14:00 27/12 Melbourne City vs Auckland FC | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1798185805_hd/1798185805_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá (1 LIVE)",14:00 27/12 Melbourne City vs Auckland FC | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá",14:00 27/12 Melbourne City vs Auckland FC | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá (1 LIVE)",14:00 27/12 Melbourne City vs Auckland FC | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá",14:00 27/12 Melbourne City vs Auckland FC | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá (1 LIVE)",14:00 27/12 Melbourne City vs Auckland FC | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="14:00 27/12 Melbourne City vs Auckland FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261227.png?v=20e65e87" group-title="⚽ Bóng Đá",14:00 27/12 Melbourne City vs Auckland FC | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá (1 LIVE)",18:00 27/12 Chonburi FC vs Sukhothai FC | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá",18:00 27/12 Chonburi FC vs Sukhothai FC | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá (1 LIVE)",18:00 27/12 Chonburi FC vs Sukhothai FC | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá",18:00 27/12 Chonburi FC vs Sukhothai FC | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá (1 LIVE)",18:00 27/12 Chonburi FC vs Sukhothai FC | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá",18:00 27/12 Chonburi FC vs Sukhothai FC | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá (1 LIVE)",18:00 27/12 Chonburi FC vs Sukhothai FC | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="18:00 27/12 Chonburi FC vs Sukhothai FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598128_f61eadf1_20261227.png?v=f61eadf1" group-title="⚽ Bóng Đá",18:00 27/12 Chonburi FC vs Sukhothai FC | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/41728b6eae2742cd88efea47b9aff663/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:00 27/12 Persib Bandung vs Pesik Kuningan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622906_46751c64_20261227.png?v=46751c64" group-title="⚽ Bóng Đá (1 LIVE)",19:00 27/12 Persib Bandung vs Pesik Kuningan | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="19:00 27/12 Persib Bandung vs Pesik Kuningan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622906_46751c64_20261227.png?v=46751c64" group-title="⚽ Bóng Đá",19:00 27/12 Persib Bandung vs Pesik Kuningan | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:00 27/12 Persib Bandung vs Pesik Kuningan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622906_46751c64_20261227.png?v=46751c64" group-title="⚽ Bóng Đá (1 LIVE)",19:00 27/12 Persib Bandung vs Pesik Kuningan | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="19:00 27/12 Persib Bandung vs Pesik Kuningan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622906_46751c64_20261227.png?v=46751c64" group-title="⚽ Bóng Đá",19:00 27/12 Persib Bandung vs Pesik Kuningan | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:00 27/12 Persib Bandung vs Pesik Kuningan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622906_46751c64_20261227.png?v=46751c64" group-title="⚽ Bóng Đá (1 LIVE)",19:00 27/12 Persib Bandung vs Pesik Kuningan | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="19:00 27/12 Persib Bandung vs Pesik Kuningan" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1622906_46751c64_20261227.png?v=46751c64" group-title="⚽ Bóng Đá",19:00 27/12 Persib Bandung vs Pesik Kuningan | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 27/12 Kuching FA vs Imigresen" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601173_ae2343a5_20261227.png?v=ae2343a5" group-title="⚽ Bóng Đá (1 LIVE)",19:15 27/12 Kuching FA vs Imigresen | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="19:15 27/12 Kuching FA vs Imigresen" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601173_ae2343a5_20261227.png?v=ae2343a5" group-title="⚽ Bóng Đá",19:15 27/12 Kuching FA vs Imigresen | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 27/12 Kuching FA vs Imigresen" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601173_ae2343a5_20261227.png?v=ae2343a5" group-title="⚽ Bóng Đá (1 LIVE)",19:15 27/12 Kuching FA vs Imigresen | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="19:15 27/12 Kuching FA vs Imigresen" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601173_ae2343a5_20261227.png?v=ae2343a5" group-title="⚽ Bóng Đá",19:15 27/12 Kuching FA vs Imigresen | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:15 27/12 Kuching FA vs Imigresen" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601173_ae2343a5_20261227.png?v=ae2343a5" group-title="⚽ Bóng Đá (1 LIVE)",19:15 27/12 Kuching FA vs Imigresen | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="19:15 27/12 Kuching FA vs Imigresen" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601173_ae2343a5_20261227.png?v=ae2343a5" group-title="⚽ Bóng Đá",19:15 27/12 Kuching FA vs Imigresen | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:50 27/12 Ittifaq vs Al Fujairah SC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1644324_b45ef9b6_20261227.png?v=b45ef9b6" group-title="⚽ Bóng Đá (1 LIVE)",19:50 27/12 Ittifaq vs Al Fujairah SC | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="19:50 27/12 Ittifaq vs Al Fujairah SC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1644324_b45ef9b6_20261227.png?v=b45ef9b6" group-title="⚽ Bóng Đá",19:50 27/12 Ittifaq vs Al Fujairah SC | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:50 27/12 Ittifaq vs Al Fujairah SC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1644324_b45ef9b6_20261227.png?v=b45ef9b6" group-title="⚽ Bóng Đá (1 LIVE)",19:50 27/12 Ittifaq vs Al Fujairah SC | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="19:50 27/12 Ittifaq vs Al Fujairah SC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1644324_b45ef9b6_20261227.png?v=b45ef9b6" group-title="⚽ Bóng Đá",19:50 27/12 Ittifaq vs Al Fujairah SC | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:50 27/12 Ittifaq vs Al Fujairah SC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1644324_b45ef9b6_20261227.png?v=b45ef9b6" group-title="⚽ Bóng Đá (1 LIVE)",19:50 27/12 Ittifaq vs Al Fujairah SC | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="19:50 27/12 Ittifaq vs Al Fujairah SC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1644324_b45ef9b6_20261227.png?v=b45ef9b6" group-title="⚽ Bóng Đá",19:50 27/12 Ittifaq vs Al Fujairah SC | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Kelantan Red Warrior FC vs Melaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601179_8ac6c45a_20261227.png?v=8ac6c45a" group-title="⚽ Bóng Đá (1 LIVE)",20:00 27/12 Kelantan Red Warrior FC vs Melaka | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Kelantan Red Warrior FC vs Melaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601179_8ac6c45a_20261227.png?v=8ac6c45a" group-title="⚽ Bóng Đá",20:00 27/12 Kelantan Red Warrior FC vs Melaka | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Kelantan Red Warrior FC vs Melaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601179_8ac6c45a_20261227.png?v=8ac6c45a" group-title="⚽ Bóng Đá (1 LIVE)",20:00 27/12 Kelantan Red Warrior FC vs Melaka | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Kelantan Red Warrior FC vs Melaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601179_8ac6c45a_20261227.png?v=8ac6c45a" group-title="⚽ Bóng Đá",20:00 27/12 Kelantan Red Warrior FC vs Melaka | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Kelantan Red Warrior FC vs Melaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601179_8ac6c45a_20261227.png?v=8ac6c45a" group-title="⚽ Bóng Đá (1 LIVE)",20:00 27/12 Kelantan Red Warrior FC vs Melaka | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Kelantan Red Warrior FC vs Melaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601179_8ac6c45a_20261227.png?v=8ac6c45a" group-title="⚽ Bóng Đá",20:00 27/12 Kelantan Red Warrior FC vs Melaka | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Al Gharafa vs Al-Ahli(Doha)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghgo0gpm0v_a5a5aebf_20261227.png?v=a5a5aebf" group-title="⚽ Bóng Đá (1 LIVE)",20:00 27/12 Al Gharafa vs Al-Ahli(Doha) | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="20:00 27/12 Al Gharafa vs Al-Ahli(Doha)" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghgo0gpm0v_a5a5aebf_20261227.png?v=a5a5aebf" group-title="⚽ Bóng Đá",20:00 27/12 Al Gharafa vs Al-Ahli(Doha) | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/d6afc947ca8843598e275915ba0ddb74/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 27/12 Catanzaro vs Empoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwnx8jryo_467374b8_20261227.png?v=467374b8" group-title="⚽ Bóng Đá (1 LIVE)",21:00 27/12 Catanzaro vs Empoli | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="21:00 27/12 Catanzaro vs Empoli" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwnx8jryo_467374b8_20261227.png?v=467374b8" group-title="⚽ Bóng Đá",21:00 27/12 Catanzaro vs Empoli | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/2bcc08682a1a4769bcf8d1c87a096208/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Manchester United vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557534_eeca447e_20261227.png?v=eeca447e" group-title="⚽ Bóng Đá (1 LIVE)",23:30 27/12 Manchester United vs Nottingham Forest | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Manchester United vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557534_eeca447e_20261227.png?v=eeca447e" group-title="⚽ Bóng Đá",23:30 27/12 Manchester United vs Nottingham Forest | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Manchester United vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557534_eeca447e_20261227.png?v=eeca447e" group-title="⚽ Bóng Đá (1 LIVE)",23:30 27/12 Manchester United vs Nottingham Forest | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Manchester United vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557534_eeca447e_20261227.png?v=eeca447e" group-title="⚽ Bóng Đá",23:30 27/12 Manchester United vs Nottingham Forest | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Manchester United vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557534_eeca447e_20261227.png?v=eeca447e" group-title="⚽ Bóng Đá (1 LIVE)",23:30 27/12 Manchester United vs Nottingham Forest | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Manchester United vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557534_eeca447e_20261227.png?v=eeca447e" group-title="⚽ Bóng Đá",23:30 27/12 Manchester United vs Nottingham Forest | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Man Utd vs Nott'm Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5" group-title="⚽ Bóng Đá (1 LIVE)",23:30 27/12 Man Utd vs Nott'm Forest | Phalang 1
+#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Man Utd vs Nott'm Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5" group-title="⚽ Bóng Đá",23:30 27/12 Man Utd vs Nott'm Forest | Phalang 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/dc3ea008795d487ebc5b415172bbe65a/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Man Utd vs Nott'm Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5" group-title="⚽ Bóng Đá (1 LIVE)",23:30 27/12 Man Utd vs Nott'm Forest | Phalang 2
+#EXTINF:-1 tvg-id="" tvg-name="23:30 27/12 Man Utd vs Nott'm Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5" group-title="⚽ Bóng Đá",23:30 27/12 Man Utd vs Nott'm Forest | Phalang 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="00:30 28/12 KAA Gent vs Royal Antwerp" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl43vryo_4934803a_20261227.png?v=4934803a" group-title="⚽ Bóng Đá (1 LIVE)",00:30 28/12 KAA Gent vs Royal Antwerp | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="00:30 28/12 KAA Gent vs Royal Antwerp" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl43vryo_4934803a_20261227.png?v=4934803a" group-title="⚽ Bóng Đá",00:30 28/12 KAA Gent vs Royal Antwerp | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/1b83f302155742fbbb7de0fc5d7d584f/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="01:30 28/12 Sampdoria vs Verona" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63284q86_28ecf327_20261227.png?v=28ecf327" group-title="⚽ Bóng Đá (1 LIVE)",01:30 28/12 Sampdoria vs Verona | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="01:30 28/12 Sampdoria vs Verona" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63284q86_28ecf327_20261227.png?v=28ecf327" group-title="⚽ Bóng Đá",01:30 28/12 Sampdoria vs Verona | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/7c3f23e98fbf4401b84ecf7c84355d65/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:30 28/12 Farense vs Portimonense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1576582_d8499e40_20261227.png?v=d8499e40" group-title="⚽ Bóng Đá (1 LIVE)",03:30 28/12 Farense vs Portimonense | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="03:30 28/12 Farense vs Portimonense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1576582_d8499e40_20261227.png?v=d8499e40" group-title="⚽ Bóng Đá",03:30 28/12 Farense vs Portimonense | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:30 28/12 Farense vs Portimonense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1576582_d8499e40_20261227.png?v=d8499e40" group-title="⚽ Bóng Đá (1 LIVE)",03:30 28/12 Farense vs Portimonense | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="03:30 28/12 Farense vs Portimonense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1576582_d8499e40_20261227.png?v=d8499e40" group-title="⚽ Bóng Đá",03:30 28/12 Farense vs Portimonense | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="03:30 28/12 Farense vs Portimonense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1576582_d8499e40_20261227.png?v=d8499e40" group-title="⚽ Bóng Đá (1 LIVE)",03:30 28/12 Farense vs Portimonense | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="03:30 28/12 Farense vs Portimonense" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1576582_d8499e40_20261227.png?v=d8499e40" group-title="⚽ Bóng Đá",03:30 28/12 Farense vs Portimonense | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá (1 LIVE)",02:00 Crystal Palace vs Arsenal | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá",02:00 Crystal Palace vs Arsenal | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá (1 LIVE)",02:00 Crystal Palace vs Arsenal | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá",02:00 Crystal Palace vs Arsenal | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá (1 LIVE)",02:00 Crystal Palace vs Arsenal | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá",02:00 Crystal Palace vs Arsenal | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá (1 LIVE)",02:00 Crystal Palace vs Arsenal | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá",02:00 Crystal Palace vs Arsenal | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá (1 LIVE)",02:00 Crystal Palace vs Arsenal | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="02:00 Crystal Palace vs Arsenal" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102676_8d61e2de_20261227.png?v=8d61e2de" group-title="⚽ Bóng Đá",02:00 Crystal Palace vs Arsenal | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/4161ee6af21f4511a49ff9ce40af534e/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:10 Kashiwa Reysol vs Gamba Osaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102655_d4e9efdf_20261227.png?v=d4e9efdf" group-title="⚽ Bóng Đá (1 LIVE)",11:10 Kashiwa Reysol vs Gamba Osaka | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="11:10 Kashiwa Reysol vs Gamba Osaka" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102655_d4e9efdf_20261227.png?v=d4e9efdf" group-title="⚽ Bóng Đá",11:10 Kashiwa Reysol vs Gamba Osaka | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:15 Melbourne City W vs Sydney W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102517_8d9fc186_20261227.png?v=8d9fc186" group-title="⚽ Bóng Đá (1 LIVE)",11:15 Melbourne City W vs Sydney W | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="11:15 Melbourne City W vs Sydney W" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102517_8d9fc186_20261227.png?v=8d9fc186" group-title="⚽ Bóng Đá",11:15 Melbourne City W vs Sydney W | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá (1 LIVE)",13:05 Kashima Antlers vs Yokohama FC | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá",13:05 Kashima Antlers vs Yokohama FC | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá (1 LIVE)",13:05 Kashima Antlers vs Yokohama FC | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá",13:05 Kashima Antlers vs Yokohama FC | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá (1 LIVE)",13:05 Kashima Antlers vs Yokohama FC | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá",13:05 Kashima Antlers vs Yokohama FC | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá (1 LIVE)",13:05 Kashima Antlers vs Yokohama FC | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="13:05 Kashima Antlers vs Yokohama FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102656_c7407ed0_20261227.png?v=c7407ed0" group-title="⚽ Bóng Đá",13:05 Kashima Antlers vs Yokohama FC | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:00 Sydney FC vs Macarthur FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102686_a27c793f_20261227.png?v=a27c793f" group-title="⚽ Bóng Đá (1 LIVE)",15:00 Sydney FC vs Macarthur FC | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="15:00 Sydney FC vs Macarthur FC" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102686_a27c793f_20261227.png?v=a27c793f" group-title="⚽ Bóng Đá",15:00 Sydney FC vs Macarthur FC | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá (1 LIVE)",15:30 FC Bhayangkara vs Persik Kediri | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá",15:30 FC Bhayangkara vs Persik Kediri | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá (1 LIVE)",15:30 FC Bhayangkara vs Persik Kediri | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá",15:30 FC Bhayangkara vs Persik Kediri | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá (1 LIVE)",15:30 FC Bhayangkara vs Persik Kediri | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá",15:30 FC Bhayangkara vs Persik Kediri | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá (1 LIVE)",15:30 FC Bhayangkara vs Persik Kediri | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="15:30 FC Bhayangkara vs Persik Kediri" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102522_2750c804_20261227.png?v=2750c804" group-title="⚽ Bóng Đá",15:30 FC Bhayangkara vs Persik Kediri | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá (1 LIVE)",16:00 Adelaide United vs Central Coast Mariners | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá",16:00 Adelaide United vs Central Coast Mariners | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá (1 LIVE)",16:00 Adelaide United vs Central Coast Mariners | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá",16:00 Adelaide United vs Central Coast Mariners | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá (1 LIVE)",16:00 Adelaide United vs Central Coast Mariners | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá",16:00 Adelaide United vs Central Coast Mariners | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá (1 LIVE)",16:00 Adelaide United vs Central Coast Mariners | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá",16:00 Adelaide United vs Central Coast Mariners | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá (1 LIVE)",16:00 Adelaide United vs Central Coast Mariners | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="16:00 Adelaide United vs Central Coast Mariners" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102523_005314ed_20261227.png?v=005314ed" group-title="⚽ Bóng Đá",16:00 Adelaide United vs Central Coast Mariners | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/af63250e680f4d04af7c2aeeb2e70c23/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="18:30 Modena vs Palermo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102534_2596ea26_20261227.png?v=2596ea26" group-title="⚽ Bóng Đá (1 LIVE)",18:30 Modena vs Palermo | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="18:30 Modena vs Palermo" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102534_2596ea26_20261227.png?v=2596ea26" group-title="⚽ Bóng Đá",18:30 Modena vs Palermo | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="19:00 Persib Bandung vs PSIM Yogyakarta" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102539_32ea28a4_20261227.png?v=32ea28a4" group-title="⚽ Bóng Đá (1 LIVE)",19:00 Persib Bandung vs PSIM Yogyakarta | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="19:00 Persib Bandung vs PSIM Yogyakarta" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102539_32ea28a4_20261227.png?v=32ea28a4" group-title="⚽ Bóng Đá",19:00 Persib Bandung vs PSIM Yogyakarta | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
-#EXTINF:-1 tvg-id="" tvg-name="19:00 Persib Bandung vs PSIM Yogyakarta" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102539_32ea28a4_20261227.png?v=32ea28a4" group-title="⚽ Bóng Đá (1 LIVE)",19:00 Persib Bandung vs PSIM Yogyakarta | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="19:00 Persib Bandung vs PSIM Yogyakarta" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102539_32ea28a4_20261227.png?v=32ea28a4" group-title="⚽ Bóng Đá",19:00 Persib Bandung vs PSIM Yogyakarta | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/530c1714ec4444f89940004bde0d28be/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="19:00 Borneo vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102690_89dc4e88_20261227.png?v=89dc4e88" group-title="⚽ Bóng Đá (1 LIVE)",19:00 Borneo vs Madura United | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="19:00 Borneo vs Madura United" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102690_89dc4e88_20261227.png?v=89dc4e88" group-title="⚽ Bóng Đá",19:00 Borneo vs Madura United | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="19:30 Anderlecht vs St. Truiden" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102542_4281a23f_20261227.png?v=4281a23f" group-title="⚽ Bóng Đá (1 LIVE)",19:30 Anderlecht vs St. Truiden | PhaoHoa 1
+#EXTINF:-1 tvg-id="" tvg-name="19:30 Anderlecht vs St. Truiden" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102542_4281a23f_20261227.png?v=4281a23f" group-title="⚽ Bóng Đá",19:30 Anderlecht vs St. Truiden | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="19:30 Anderlecht vs St. Truiden" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102542_4281a23f_20261227.png?v=4281a23f" group-title="⚽ Bóng Đá (1 LIVE)",19:30 Anderlecht vs St. Truiden | PhaoHoa 2
+#EXTINF:-1 tvg-id="" tvg-name="19:30 Anderlecht vs St. Truiden" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102542_4281a23f_20261227.png?v=4281a23f" group-title="⚽ Bóng Đá",19:30 Anderlecht vs St. Truiden | PhaoHoa 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://live.khoga.space/live/livehub13.flv
-#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá (1 LIVE)",21:00 Coventry vs Chelsea | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá",21:00 Coventry vs Chelsea | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá (1 LIVE)",21:00 Coventry vs Chelsea | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá",21:00 Coventry vs Chelsea | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá (1 LIVE)",21:00 Coventry vs Chelsea | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá",21:00 Coventry vs Chelsea | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá (1 LIVE)",21:00 Coventry vs Chelsea | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá",21:00 Coventry vs Chelsea | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá (1 LIVE)",21:00 Coventry vs Chelsea | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="21:00 Coventry vs Chelsea" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102562_b06074cf_20261227.png?v=b06074cf" group-title="⚽ Bóng Đá",21:00 Coventry vs Chelsea | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/8c26cb27b5cd4fb4850f8b45242ac8d4/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:00 Genk vs Lommel SK" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102576_94bc73c6_20261227.png?v=94bc73c6" group-title="⚽ Bóng Đá (1 LIVE)",22:00 Genk vs Lommel SK | PhaoHoa 1
+#EXTINF:-1 tvg-id="" tvg-name="22:00 Genk vs Lommel SK" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102576_94bc73c6_20261227.png?v=94bc73c6" group-title="⚽ Bóng Đá",22:00 Genk vs Lommel SK | PhaoHoa 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="22:00 Genk vs Lommel SK" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102576_94bc73c6_20261227.png?v=94bc73c6" group-title="⚽ Bóng Đá (1 LIVE)",22:00 Genk vs Lommel SK | PhaoHoa 2
+#EXTINF:-1 tvg-id="" tvg-name="22:00 Genk vs Lommel SK" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102576_94bc73c6_20261227.png?v=94bc73c6" group-title="⚽ Bóng Đá",22:00 Genk vs Lommel SK | PhaoHoa 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://live.khoga.space/live/livehub13.flv
-#EXTINF:-1 tvg-id="" tvg-name="22:30 Santa Clara vs Estrela" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102593_7d32b275_20261227.png?v=7d32b275" group-title="⚽ Bóng Đá (1 LIVE)",22:30 Santa Clara vs Estrela | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="22:30 Santa Clara vs Estrela" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102593_7d32b275_20261227.png?v=7d32b275" group-title="⚽ Bóng Đá",22:30 Santa Clara vs Estrela | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá (1 LIVE)",23:00 Al Nassr vs Al Wasl | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá",23:00 Al Nassr vs Al Wasl | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá (1 LIVE)",23:00 Al Nassr vs Al Wasl | CCport 1
+#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá",23:00 Al Nassr vs Al Wasl | CCport 1
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá (1 LIVE)",23:00 Al Nassr vs Al Wasl | CCport 2
+#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá",23:00 Al Nassr vs Al Wasl | CCport 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá (1 LIVE)",23:00 Al Nassr vs Al Wasl | CCport 3
+#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá",23:00 Al Nassr vs Al Wasl | CCport 3
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://fhd-01.cctvsignal.xyz/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá (1 LIVE)",23:00 Al Nassr vs Al Wasl | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="23:00 Al Nassr vs Al Wasl" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261227.png?v=3928c914" group-title="⚽ Bóng Đá",23:00 Al Nassr vs Al Wasl | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
 https://pull.digitalcdn.net/live/a184f751e9ac41a8967ff82891feb526/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="23:30 Manchester Utd vs Nottingham" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102604_51363480_20261227.png?v=51363480" group-title="⚽ Bóng Đá (1 LIVE)",23:30 Manchester Utd vs Nottingham | PhaoHoa
+#EXTINF:-1 tvg-id="" tvg-name="23:30 Manchester Utd vs Nottingham" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102604_51363480_20261227.png?v=51363480" group-title="⚽ Bóng Đá",23:30 Manchester Utd vs Nottingham | PhaoHoa
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xoiche.live/
@@ -502,11 +497,11 @@ https://pzhgifbkllliv.vcdn.cloud/1798185749_hd/1798185749_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1797941306_hd/1797941306_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="08:41 27/12 🔴 Darwin Vergara vs Pascal Dufresne" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3301404329_d6c9cda9_20261227.png?v=d6c9cda9" group-title="🎱 Billiards (1 LIVE)",08:41 27/12 🔴 Darwin Vergara vs Pascal Dufresne | Choang
+#EXTINF:-1 tvg-id="" tvg-name="09:00 27/12 🔴 Darwin Vergara vs Pascal Dufresne" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8c5ee2a6d0_d6c9cda9_20261227.png?v=d6c9cda9" group-title="🎱 Billiards (1 LIVE)",09:00 27/12 🔴 Darwin Vergara vs Pascal Dufresne | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
-https://cdn.sports-cas889abxfileposo.site/live/live11940/index.m3u8
+https://cdn.sports-cas889abxfileposo.site/live/live11941/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="11:05 27/12 Toray Arrows Nữ vs Hisamitsu Springs Nữ" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/qhrvgy9hofxu_0436d00f_20261227.png?v=0436d00f" group-title="🏐 Bóng Chuyền",11:05 27/12 Toray Arrows Nữ vs Hisamitsu Springs Nữ | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
