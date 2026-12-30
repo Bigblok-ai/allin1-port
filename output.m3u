@@ -202,11 +202,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="22:45 30/12 Al-Jazira(UAE) vs Baniyas" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6add46ca24d46db870f8a78e_cf7cb9a9_20261230.png?v=cf7cb9a9" group-title="⚽ Bóng Đá (8 LIVE)",22:45 30/12 Al-Jazira(UAE) vs Baniyas | Phalang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="23:00 30/12 Al Faisaly Amman vs Al Salt" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/7ojcoej90ulv_b08d27cf_20261230.png?v=b08d27cf" group-title="⚽ Bóng Đá (8 LIVE)",23:00 30/12 Al Faisaly Amman vs Al Salt | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -357,11 +352,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="02:30 31/12 Newcastle vs Nott'm Forest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd407rep_8e92f3b7_20261230.png?v=8e92f3b7" group-title="⚽ Bóng Đá (8 LIVE)",02:30 31/12 Newcastle vs Nott'm Forest | Phalang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://phalang.live/
-https://pull.digitalcdn.net/live/33ff19466b5a4fba8a6e87c9f3bbff04/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="02:30 31/12 Man Utd vs Sunderland" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h68n0lmoj_20141e0e_20261230.png?v=20141e0e" group-title="⚽ Bóng Đá (8 LIVE)",02:30 31/12 Man Utd vs Sunderland | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -482,6 +472,11 @@ https://pzhgifbkllliv.vcdn.cloud/1798606654_hd/1798606654_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1798476714_hd/1798476714_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="07:00 31/12 Detroit Pistons vs New Orleans Pelicans" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39748277_54c33a19_20261230.png?v=54c33a19" group-title="🏀 Bóng Rổ (2 LIVE)",07:00 31/12 Detroit Pistons vs New Orleans Pelicans | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1798638068_hd/1798638068_hd@720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="07:30 31/12 Toronto Raptors vs Washington Wizards" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/20848279_b05e934b_20261230.png?v=b05e934b" group-title="🏀 Bóng Rổ (2 LIVE)",07:30 31/12 Toronto Raptors vs Washington Wizards | GV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -502,6 +497,11 @@ https://pzhgifbkllliv.vcdn.cloud/1798637966_hd/1798637966_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1798637992_hd/1798637992_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="10:00 31/12 Golden State Warriors vs Houston Rockets" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/36709271_0c9a30c7_20261230.png?v=0c9a30c7" group-title="🏀 Bóng Rổ (2 LIVE)",10:00 31/12 Golden State Warriors vs Houston Rockets | GV
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1798638010_hd/1798638010_hd@720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="20:02 30/12 🔴 huy c300 vs báo xám" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-96f30d8a2b_1dfb9e95_20261230.png?v=1dfb9e95" group-title="🎱 Billiards (1 LIVE)",20:02 30/12 🔴 huy c300 vs báo xám | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -562,7 +562,12 @@ https://pull.digitalcdn.net/live/3101173513d04297b7fe6767d8e18204/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1798479131_hd/1798479131_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="11:00 31/12 Super RIZIN.6 vs Super RIZIN.6" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/dhh4x22247jm_3d9c567b_20261230.png?v=3d9c567b" group-title="🥊 Võ Thuật",11:00 31/12 Super RIZIN.6 vs Super RIZIN.6 | GV
+#EXTINF:-1 tvg-id="" tvg-name="11:00 31/12 Super RIZIN.6 vs Super RIZIN.6" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/m3x1ngz3lwuk_31fb032c_20261230.png?v=31fb032c" group-title="🥊 Võ Thuật",11:00 31/12 Super RIZIN.6 vs Super RIZIN.6 | GV 1
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://giovang.store/
+https://pzhgifbkllliv.vcdn.cloud/1798638116_hd/1798638116_hd@720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="11:00 31/12 Super RIZIN.6 vs Super RIZIN.6" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/m3x1ngz3lwuk_31fb032c_20261230.png?v=31fb032c" group-title="🥊 Võ Thuật",11:00 31/12 Super RIZIN.6 vs Super RIZIN.6 | GV 2
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://giovang.store/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
