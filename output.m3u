@@ -52,12 +52,7 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
 #EXTINF:-1 tvg-id="" tvg-name="MrBean" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/b55bc93a3f7c19f97ead263a719b83eb449e4b103d314604c6d175e1a067524e.jpg" group-title="📺 Kênh Truyền Hình (19 LIVE)",MrBean | amagi
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:00 🔴 Central Coast Mariners vs Melbourne City" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103135_ca1a0154_20261231.png?v=ca1a0154" group-title="⚽ Bóng Đá (1 LIVE)",15:00 🔴 Central Coast Mariners vs Melbourne City | PhaoHoa
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://xoiche.live/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
-#EXTINF:-1 tvg-id="" tvg-name="15:00 🔴 Central Coast Mariners vs Melbourne City" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103135_ca1a0154_20261231.png?v=ca1a0154" group-title="⚽ Bóng Đá (1 LIVE)",15:00 🔴 Central Coast Mariners vs Melbourne City | Phalang
+#EXTINF:-1 tvg-id="" tvg-name="15:00 31/12 🔴 Central Coast Mariners vs Melbourne City" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgpn8dr51_7c911c39_20261231.png?v=7c911c39" group-title="⚽ Bóng Đá (1 LIVE)",15:00 31/12 🔴 Central Coast Mariners vs Melbourne City | Phalang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://phalang.live/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://phalang.live/
@@ -392,17 +387,12 @@ https://pzhgifbkllliv.vcdn.cloud/1798690840_hd/1798690840_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.store/
 https://pzhgifbkllliv.vcdn.cloud/1798690889_hd/1798690889_hd@720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="15:32 31/12 🔴 lẫy vs vương" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e6ced1772b_eb2be2c3_20261231.png?v=eb2be2c3" group-title="🎱 Billiards (3 LIVE)",15:32 31/12 🔴 lẫy vs vương | Choang
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://choangtv25.com/
-https://cdn.sports-cas889abxfileposo.site/live/live12104/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:07 31/12 🔴 Khải tony vs dũng quốc oai" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c26b250bc4_43ee08e8_20261231.png?v=43ee08e8" group-title="🎱 Billiards (3 LIVE)",16:07 31/12 🔴 Khải tony vs dũng quốc oai | Choang
+#EXTINF:-1 tvg-id="" tvg-name="16:07 31/12 🔴 Khải tony vs dũng quốc oai" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c26b250bc4_43ee08e8_20261231.png?v=43ee08e8" group-title="🎱 Billiards (2 LIVE)",16:07 31/12 🔴 Khải tony vs dũng quốc oai | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
 https://cdn.sports-cas889abxfileposo.site/live/live12105/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="16:38 31/12 🔴 Guard vs Jeje Lowest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bba0d8cc82_630a1c4c_20261231.png?v=630a1c4c" group-title="🎱 Billiards (3 LIVE)",16:38 31/12 🔴 Guard vs Jeje Lowest | Choang
+#EXTINF:-1 tvg-id="" tvg-name="16:38 31/12 🔴 Guard vs Jeje Lowest" tvg-logo="https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bba0d8cc82_630a1c4c_20261231.png?v=630a1c4c" group-title="🎱 Billiards (2 LIVE)",16:38 31/12 🔴 Guard vs Jeje Lowest | Choang
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Referer":"https://choangtv25.com/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://choangtv25.com/
